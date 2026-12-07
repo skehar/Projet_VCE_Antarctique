@@ -1,8 +1,8 @@
-#################################
-# Auteur : Baptiste Penel       #
-# mail : baptistepenel@orange.fr#
-# dernière édition : 07/12/2026 #
-#################################
+######################################################
+# Auteur : Baptiste Penel                            #
+# mail : baptist.epenel@etu.univ-grenoble-alpes.fr   #
+# dernière édition : 07/12/2026                      #
+######################################################
 
 
 # Ce fichier permet d'enregistrer dans un fichier 'allsta_Tanomaly.csv' en plus
