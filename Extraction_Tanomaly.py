@@ -1,6 +1,6 @@
 ######################################################
 # Auteur : Baptiste Penel                            #
-# mail : baptist.epenel@etu.univ-grenoble-alpes.fr   #
+# mail : baptiste.penel@etu.univ-grenoble-alpes.fr   #
 # dernière édition : 07/12/2026                      #
 ######################################################
 
