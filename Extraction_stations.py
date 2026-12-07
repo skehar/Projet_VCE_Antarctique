@@ -1,8 +1,8 @@
-#################################
-# Auteur : Baptiste Penel       #
-# mail : baptistepenel@orange.fr#
-# dernière édition : 07/12/2026 #
-#################################
+######################################################
+# Auteur : Baptiste Penel                            #
+# mail : baptiste.penel@etu.univ-grenoble-alpes.fr   #
+# dernière édition : 07/12/2026                      #
+######################################################
 
 # Ce Fichier permet de rassembler toutes les données des stations dans un seul fichier allsta.csv
 # Tous les fichiers des stations doivent dans un premier temps êtres rassemblés dans un dossier "Antarctic_stations"
