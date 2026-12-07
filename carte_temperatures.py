@@ -1,8 +1,8 @@
-#################################
-# Auteur : Baptiste Penel       #
-# mail : baptistepenel@orange.fr#
-# dernière édition : 07/12/2026 #
-#################################
+######################################################
+# Auteur : Baptiste Penel                            #
+# mail : baptiste.penel@etu.univ-grenoble-alpes.fr   #
+# dernière édition : 07/12/2026                      #
+######################################################
 
 # Ce fichier affiche la carte de l'Antarctique avec toutes les stations marquées.
 # Pour réaliser la carte il est nécessaire d'avoir le fichier 'waypoint_stations.csv'
