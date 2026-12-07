@@ -1,8 +1,8 @@
-#################################
-# Auteur : Baptiste Penel       #
-# mail : baptistepenel@orange.fr#
-# dernière édition : 07/12/2026 #
-#################################
+######################################################
+# Auteur : Baptiste Penel                            #
+# mail : baptiste.penel@etu.univ-grenoble-alpes.fr   #
+# dernière édition : 07/12/2026                      #
+######################################################
 
 # Ce fichier affiche un bar plot de toutes les stations du fichier 'allsta_Tanomaly.csv'
 # Les valeurs affichées dans ce graphe sont les résultats des test de Mann Kendall
